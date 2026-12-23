@@ -106,3 +106,8 @@ data needs those checks removed. The settings the original searches chose are in
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+## Contributors
+
+- Mert, author
+- Claude (Anthropic), contributed code, measurements and documentation
