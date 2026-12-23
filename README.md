@@ -102,3 +102,7 @@ data needs those checks removed. The settings the original searches chose are in
 | `benchmarks/` | The Python benchmark split and the measurement script |
 | `results/` | Recorded measurements |
 | `tests/` | Tests |
+
+## License
+
+MIT. See [LICENSE](LICENSE).

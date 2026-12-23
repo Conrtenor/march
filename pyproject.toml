@@ -7,6 +7,7 @@ name = "march-chocolate"
 version = "1.0.0"
 description = "mArch Chocolate: next-byte prediction by counting, without a neural network"
 readme = "README.md"
+license = "MIT"
 requires-python = ">=3.12"
 dependencies = ["numpy>=1.24"]
 
