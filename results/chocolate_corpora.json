@@ -1,0 +1,51 @@
+{
+  "note": "Recorded when Chocolate was released. Python is reproducible with benchmarks/; the other corpora were built from documentation installed on the measuring machine (macOS manual pages, SDK C headers, the system word list, CUPS documentation) and are not redistributed.",
+  "corpora": {
+    "python": {
+      "targets": 359552,
+      "top1": 0.7406578186187255,
+      "bits_per_byte": 1.545449458446095,
+      "median_ms_per_128": 0.03125,
+      "int8_transformer_top1": 0.6794650008899964
+    },
+    "manual_pages": {
+      "targets": 32768,
+      "top1": 0.544891357421875,
+      "bits_per_byte": 3.0827574158718507,
+      "median_ms_per_128": 0.0337915,
+      "int8_transformer_top1": 0.373931884765625
+    },
+    "c_sdk_headers": {
+      "targets": 32768,
+      "top1": 0.623565673828125,
+      "bits_per_byte": 2.662287586610119,
+      "median_ms_per_128": 0.0313955,
+      "int8_transformer_top1": 0.396759033203125
+    },
+    "dictionary": {
+      "targets": 32768,
+      "top1": 0.70513916015625,
+      "bits_per_byte": 1.9742629402852003,
+      "median_ms_per_128": 0.024417,
+      "int8_transformer_top1": 0.305023193359375
+    },
+    "prose": {
+      "targets": 291456,
+      "top1": 0.5911664196310935,
+      "bits_per_byte": 2.3866572509260227,
+      "median_ms_per_128": 0.033334,
+      "int8_transformer_top1": 0.48925738361879667
+    }
+  },
+  "int8_transformer_reference": {
+    "bytes": 100212,
+    "accuracy": 0.6794650008899964,
+    "bits": 1.739793660351753,
+    "median_ms": 0.879917,
+    "fit_s": 77.0149894169881
+  },
+  "fit_10m_python": {
+    "fit_s": 8.845046291127801,
+    "peak_fit_rss_bytes": 686915584
+  }
+}

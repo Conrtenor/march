@@ -1,0 +1,61 @@
+{
+  "checkpoint": {
+    "bytes": 99223,
+    "sha256": "1f2a7ed23c0f1ae70e7ce72c2f308f54567993d13834f34cb06e37f6c75f5c54"
+  },
+  "test": {
+    "n": 359552,
+    "top1": 0.7406578186187255,
+    "top5": 0.8965462575649698,
+    "bits_per_byte": 1.5454494953155518
+  },
+  "validation": {
+    "n": 213504,
+    "top1": 0.7396770083932853,
+    "top5": 0.897472646882494,
+    "bits_per_byte": 1.5323009490966797
+  },
+  "latency_per_128": {
+    "median_us": 33.20805262774229,
+    "p95_us": 38.92325330525636
+  },
+  "fit": {
+    "fit_s": 8.728351292083971,
+    "peak_fit_rss_bytes": 1707491328,
+    "stages": [
+      {
+        "stage": "Adaptive recall",
+        "seconds": 1.2387377920094877,
+        "cpu_seconds": 1.236398,
+        "process_peak_rss_bytes": 1217134592
+      },
+      {
+        "stage": "Structural discovery",
+        "seconds": 1.7162058330141008,
+        "cpu_seconds": 7.2017619999999996,
+        "process_peak_rss_bytes": 1656307712
+      },
+      {
+        "stage": "Copy confidence",
+        "seconds": 2.171605332987383,
+        "cpu_seconds": 2.165865,
+        "process_peak_rss_bytes": 1701314560
+      },
+      {
+        "stage": "Protected fallback",
+        "seconds": 0.9950548750348389,
+        "cpu_seconds": 0.989573,
+        "process_peak_rss_bytes": 1707491328
+      },
+      {
+        "stage": "Learned override",
+        "seconds": 2.606695167021826,
+        "cpu_seconds": 2.5996520000000007,
+        "process_peak_rss_bytes": 1707491328
+      }
+    ],
+    "bytes": 99223,
+    "sha256": "1f2a7ed23c0f1ae70e7ce72c2f308f54567993d13834f34cb06e37f6c75f5c54",
+    "matches_release": true
+  }
+}

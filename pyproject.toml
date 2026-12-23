@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "march-chocolate"
+version = "1.0.0"
+description = "mArch Chocolate: next-byte prediction by counting, without a neural network"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy>=1.24"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"march.chocolate" = ["model/*.bin", "native/*.c", "native/*.h", "_kernels/*.so"]
+"march.chocolate.training" = ["settings/*.json"]

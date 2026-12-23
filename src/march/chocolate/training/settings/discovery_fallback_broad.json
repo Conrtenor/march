@@ -1,0 +1,354 @@
+{
+  "train": "382147d21c162b8b8a4b31dc4ae701ae0886b819f93e7479127978e14115a5a6",
+  "test": "148ffb771ba33555c42e709e51220aa8ce2ebc28ca3c12e1a8e003b72302bbab",
+  "trained_targets": 10000000,
+  "selected": {
+    "removed": [],
+    "rule": {
+      "operation": "pair",
+      "argument": 3,
+      "limit": 0,
+      "copy_only": false,
+      "copy_class": false
+    },
+    "cost": 1.0,
+    "entries": 413,
+    "bytes": 98957,
+    "accuracy": 0.7380049085731415,
+    "wrong_accuracy": 0.4393225176330226,
+    "right_accuracy": 0.9582078406969509,
+    "bits": 1.5400857972689315,
+    "sha256": "ec449da63c6bd792c360555d48e269ef656eff16dbf464170c3992de6feaf64f"
+  },
+  "shortlisted": [
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 3,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 413,
+      "bytes": 98957,
+      "accuracy": 0.7380049085731415,
+      "wrong_accuracy": 0.4393225176330226,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5400857972689315
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 6,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 513,
+      "bytes": 99069,
+      "accuracy": 0.7379206010191847,
+      "wrong_accuracy": 0.4391119740797492,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.53905100032397
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 5,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 240,
+      "bytes": 98777,
+      "accuracy": 0.7378784472422062,
+      "wrong_accuracy": 0.43900670230311256,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5375287643846387
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 6,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 240,
+      "bytes": 98773,
+      "accuracy": 0.7378690797362111,
+      "wrong_accuracy": 0.43898330857497103,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5380553400389962
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 3,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 384,
+      "bytes": 98925,
+      "accuracy": 0.7378690797362111,
+      "wrong_accuracy": 0.43898330857497103,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5401705144213245
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 6,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 384,
+      "bytes": 98933,
+      "accuracy": 0.7378456609712231,
+      "wrong_accuracy": 0.4389248242546173,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5384629772282885
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 5,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 160,
+      "bytes": 98677,
+      "accuracy": 0.7378269259592326,
+      "wrong_accuracy": 0.43887803679833437,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5373926617255909
+    },
+    {
+      "removed": [],
+      "rule": {
+        "operation": "pair",
+        "argument": 5,
+        "limit": 0,
+        "copy_only": false,
+        "copy_class": false
+      },
+      "cost": 1.0,
+      "entries": 96,
+      "bytes": 98593,
+      "accuracy": 0.737798823441247,
+      "wrong_accuracy": 0.4388078556139099,
+      "right_accuracy": 0.9582078406969509,
+      "bits": 1.5372201000148982
+    }
+  ],
+  "passing_validation": 112,
+  "validation": {
+    "baseline": {
+      "all": {
+        "n": 213504,
+        "correct": 157345,
+        "accuracy": 0.7369651154076738,
+        "top5": 0.8963813324340527,
+        "bits": 1.536340307690551
+      },
+      "wrong_copy": {
+        "n": 85493,
+        "correct": 37337,
+        "accuracy": 0.43672581380931774,
+        "top5": 0.7618401506556093,
+        "bits": 3.1817212810728885
+      },
+      "right_copy": {
+        "n": 120525,
+        "correct": 115488,
+        "accuracy": 0.9582078406969509,
+        "top5": 0.9957685127566895,
+        "bits": 0.3215604686554267
+      }
+    },
+    "fallback": {
+      "all": {
+        "n": 213504,
+        "correct": 157567,
+        "accuracy": 0.7380049085731415,
+        "top5": 0.8966529901079137,
+        "bits": 1.5400857973764708
+      },
+      "wrong_copy": {
+        "n": 85493,
+        "correct": 37559,
+        "accuracy": 0.4393225176330226,
+        "top5": 0.7625185687717123,
+        "bits": 3.1854364506562676
+      },
+      "right_copy": {
+        "n": 120525,
+        "correct": 115488,
+        "accuracy": 0.9582078406969509,
+        "top5": 0.9957685127566895,
+        "bits": 0.3255601038905294
+      }
+    }
+  },
+  "held_out": {
+    "baseline": {
+      "all": {
+        "n": 359552,
+        "correct": 265724,
+        "accuracy": 0.7390419188323246,
+        "top5": 0.8961012593449627,
+        "bits": 1.5476504140158218
+      },
+      "wrong_copy": {
+        "n": 138866,
+        "correct": 59240,
+        "accuracy": 0.4265983034004004,
+        "top5": 0.7560021891607737,
+        "bits": 3.286965740205763
+      },
+      "right_copy": {
+        "n": 206109,
+        "correct": 198289,
+        "accuracy": 0.9620589105764425,
+        "top5": 0.9957449698945704,
+        "bits": 0.3061008743504352
+      }
+    },
+    "fallback": {
+      "all": {
+        "n": 359552,
+        "correct": 265870,
+        "accuracy": 0.7394479797080812,
+        "top5": 0.8960372908508366,
+        "bits": 1.551323025564457
+      },
+      "wrong_copy": {
+        "n": 138866,
+        "correct": 59386,
+        "accuracy": 0.42764967666671466,
+        "top5": 0.7558365618653954,
+        "bits": 3.2916869506560342
+      },
+      "right_copy": {
+        "n": 206109,
+        "correct": 198289,
+        "accuracy": 0.9620589105764425,
+        "top5": 0.9957449698945704,
+        "bits": 0.3093267364775031
+      }
+    }
+  },
+  "paired": {
+    "baseline": {
+      "trials_ms": [
+        [
+          0.028084,
+          0.0350662
+        ],
+        [
+          0.028167,
+          0.035524599999999996
+        ],
+        [
+          0.028166,
+          0.036041
+        ],
+        [
+          0.028125,
+          0.0351086
+        ],
+        [
+          0.028833,
+          0.0355
+        ],
+        [
+          0.02825,
+          0.035333
+        ],
+        [
+          0.027875,
+          0.03325
+        ]
+      ],
+      "median_ms": 0.028166,
+      "p95_ms": 0.035333
+    },
+    "fallback": {
+      "trials_ms": [
+        [
+          0.029042,
+          0.03621679999999999
+        ],
+        [
+          0.029083,
+          0.036400199999999994
+        ],
+        [
+          0.029167,
+          0.03669159999999999
+        ],
+        [
+          0.029125,
+          0.036208
+        ],
+        [
+          0.029708,
+          0.0365416
+        ],
+        [
+          0.029209,
+          0.035625
+        ],
+        [
+          0.028958,
+          0.034649599999999996
+        ]
+      ],
+      "median_ms": 0.029125,
+      "p95_ms": 0.03621679999999999
+    }
+  },
+  "archived_transformer": {
+    "bytes": 100212,
+    "n": 359552,
+    "correct": 244303,
+    "accuracy": 0.6794650008899964,
+    "top5": 0.869812989498042,
+    "bits": 1.739793660351753,
+    "median_ms": 0.879917,
+    "p95_ms": 1.137934,
+    "slices": {
+      "wrong_copy": {
+        "n": 138866,
+        "correct": 60379,
+        "accuracy": 0.4348004551150029,
+        "top5": 0.7533809571817436,
+        "bits": 3.0078346938216374
+      },
+      "absent": {
+        "n": 14524,
+        "correct": 3034,
+        "accuracy": 0.20889562104103554,
+        "top5": 0.48932800881299915,
+        "bits": 5.059624818823829
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+build/
+dist/
+src/march/chocolate/_kernels/
+.venv/
+.DS_Store
